@@ -1,0 +1,5 @@
+*.o
+dotsandboxes
+.DS_Store
+.vscode/
+*.dSYM/
