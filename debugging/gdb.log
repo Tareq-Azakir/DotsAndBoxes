@@ -1,0 +1,42 @@
+Breakpoint 1 at 0x2294: file bot.c, line 193.
+Starting program: /root/DotsAndBoxes/dotsandboxes 
+
+Breakpoint 1, botChooseMove (scoreA=0, scoreB=0, r1=0xfffffffffbe4, c1=0xfffffffffbe8, r2=0xfffffffffbec, c2=0xfffffffffbf0) at bot.c:193
+193	                  int *r1, int *c1, int *r2, int *c2) {
+#0  botChooseMove (scoreA=0, scoreB=0, r1=0xfffffffffbe4, c1=0xfffffffffbe8, r2=0xfffffffffbec, c2=0xfffffffffbf0) at bot.c:193
+#1  0x0000aaaaaaaa1290 in playGame (mode=2) at game.c:53
+#2  0x0000aaaaaaaa0ae4 in main () at main.c:21
+scoreA = 0
+scoreB = 0
+r1 = 0xfffffffffbe4
+c1 = 0xfffffffffbe8
+r2 = 0xfffffffffbec
+c2 = 0xfffffffffbf0
+$1 = 0
+$2 = 0
+Breakpoint 2 at 0xaaaaaaaa1f60: file bot.c, line 142.
+Continuing.
+
+Breakpoint 2, minimax (state=0xfffffffff898, depth=3, alpha=-2147483648, beta=2147483647) at bot.c:142
+142	static int minimax(const SearchState *state, int depth, int alpha, int beta) {
+state = 0xfffffffff898
+depth = 3
+alpha = -2147483648
+beta = 2147483647
+$3 = 3
+$4 = -2147483648
+$5 = 2147483647
+#0  minimax (state=0xfffffffff898, depth=3, alpha=-2147483648, beta=2147483647) at bot.c:142
+#1  0x0000aaaaaaaa2564 in botChooseMove (scoreA=0, scoreB=0, r1=0xfffffffffbe4, c1=0xfffffffffbe8, r2=0xfffffffffbec, c2=0xfffffffffbf0) at bot.c:228
+#2  0x0000aaaaaaaa1290 in playGame (mode=2) at game.c:53
+#3  0x0000aaaaaaaa0ae4 in main () at main.c:21
+Undefined command: "finisg".  Try "help".
+Run till exit from #0  minimax (state=0xfffffffff898, depth=3, alpha=-2147483648, beta=2147483647) at bot.c:142
+0x0000aaaaaaaa2564 in botChooseMove (scoreA=0, scoreB=0, r1=0xfffffffffbe4, c1=0xfffffffffbe8, r2=0xfffffffffbec, c2=0xfffffffffbf0) at bot.c:228
+228	        int value = minimax(&next, SEARCH_DEPTH, alpha, beta);
+Value returned is $6 = 0
+Continuing.
+
+Program received signal SIGINT, Interrupt.
+__syscall3 (n=63, a=0, b=281474842484296, c=1024) at ./arch/aarch64/syscall_arch.h:38
+warning: 38	./arch/aarch64/syscall_arch.h: No such file or directory
