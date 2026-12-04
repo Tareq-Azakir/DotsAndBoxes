@@ -1,7 +1,7 @@
-
 #ifndef GAME_H
 #define GAME_H
 
-void playGame(void);
+/* mode 1 = Human vs Human, mode 2 = Human vs Hard Bot */
+void playGame(int mode);
 
 #endif

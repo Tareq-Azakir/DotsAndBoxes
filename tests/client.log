@@ -1,0 +1,765 @@
+============================
+       DOTS AND BOXES
+============================
+1. Human vs Human
+2. Human vs Hard Bot
+3. Host network game
+4. Join network game
+Choose game mode: Host IPv4 address: Connected. You are Player B.
+
+       0   1   2   3   4   5
+0   .    .    .    .    .    .
+                              
+1   .    .    .    .    .    .
+                              
+2   .    .    .    .    .    .
+                              
+3   .    .    .    .    .    .
+                              
+4   .    .    .    .    .    .
+Waiting for Player A...
+
+       0   1   2   3   4   5
+0   .--- .    .    .    .    .
+                              
+1   .    .    .    .    .    .
+                              
+2   .    .    .    .    .    .
+                              
+3   .    .    .    .    .    .
+                              
+4   .    .    .    .    .    .
+
+Player A: 0 | Player B: 0
+
+Player B's turn
+Enter row1 col1 row2 col2: 
+       0   1   2   3   4   5
+0   .--- .--- .    .    .    .
+                              
+1   .    .    .    .    .    .
+                              
+2   .    .    .    .    .    .
+                              
+3   .    .    .    .    .    .
+                              
+4   .    .    .    .    .    .
+
+Player A: 0 | Player B: 0
+Waiting for Player A...
+
+       0   1   2   3   4   5
+0   .--- .--- .--- .    .    .
+                              
+1   .    .    .    .    .    .
+                              
+2   .    .    .    .    .    .
+                              
+3   .    .    .    .    .    .
+                              
+4   .    .    .    .    .    .
+
+Player A: 0 | Player B: 0
+
+Player B's turn
+Enter row1 col1 row2 col2: 
+       0   1   2   3   4   5
+0   .--- .--- .--- .--- .    .
+                              
+1   .    .    .    .    .    .
+                              
+2   .    .    .    .    .    .
+                              
+3   .    .    .    .    .    .
+                              
+4   .    .    .    .    .    .
+
+Player A: 0 | Player B: 0
+Waiting for Player A...
+
+       0   1   2   3   4   5
+0   .--- .--- .--- .--- .--- .
+                              
+1   .    .    .    .    .    .
+                              
+2   .    .    .    .    .    .
+                              
+3   .    .    .    .    .    .
+                              
+4   .    .    .    .    .    .
+
+Player A: 0 | Player B: 0
+
+Player B's turn
+Enter row1 col1 row2 col2: 
+       0   1   2   3   4   5
+0   .--- .--- .--- .--- .--- .
+                              
+1   .--- .    .    .    .    .
+                              
+2   .    .    .    .    .    .
+                              
+3   .    .    .    .    .    .
+                              
+4   .    .    .    .    .    .
+
+Player A: 0 | Player B: 0
+Waiting for Player A...
+
+       0   1   2   3   4   5
+0   .--- .--- .--- .--- .--- .
+                              
+1   .--- .--- .    .    .    .
+                              
+2   .    .    .    .    .    .
+                              
+3   .    .    .    .    .    .
+                              
+4   .    .    .    .    .    .
+
+Player A: 0 | Player B: 0
+
+Player B's turn
+Enter row1 col1 row2 col2: 
+       0   1   2   3   4   5
+0   .--- .--- .--- .--- .--- .
+                              
+1   .--- .--- .--- .    .    .
+                              
+2   .    .    .    .    .    .
+                              
+3   .    .    .    .    .    .
+                              
+4   .    .    .    .    .    .
+
+Player A: 0 | Player B: 0
+Waiting for Player A...
+
+       0   1   2   3   4   5
+0   .--- .--- .--- .--- .--- .
+                              
+1   .--- .--- .--- .--- .    .
+                              
+2   .    .    .    .    .    .
+                              
+3   .    .    .    .    .    .
+                              
+4   .    .    .    .    .    .
+
+Player A: 0 | Player B: 0
+
+Player B's turn
+Enter row1 col1 row2 col2: 
+       0   1   2   3   4   5
+0   .--- .--- .--- .--- .--- .
+                              
+1   .--- .--- .--- .--- .--- .
+                              
+2   .    .    .    .    .    .
+                              
+3   .    .    .    .    .    .
+                              
+4   .    .    .    .    .    .
+
+Player A: 0 | Player B: 0
+Waiting for Player A...
+
+       0   1   2   3   4   5
+0   .--- .--- .--- .--- .--- .
+                              
+1   .--- .--- .--- .--- .--- .
+                              
+2   .--- .    .    .    .    .
+                              
+3   .    .    .    .    .    .
+                              
+4   .    .    .    .    .    .
+
+Player A: 0 | Player B: 0
+
+Player B's turn
+Enter row1 col1 row2 col2: 
+       0   1   2   3   4   5
+0   .--- .--- .--- .--- .--- .
+                              
+1   .--- .--- .--- .--- .--- .
+                              
+2   .--- .--- .    .    .    .
+                              
+3   .    .    .    .    .    .
+                              
+4   .    .    .    .    .    .
+
+Player A: 0 | Player B: 0
+Waiting for Player A...
+
+       0   1   2   3   4   5
+0   .--- .--- .--- .--- .--- .
+                              
+1   .--- .--- .--- .--- .--- .
+                              
+2   .--- .--- .--- .    .    .
+                              
+3   .    .    .    .    .    .
+                              
+4   .    .    .    .    .    .
+
+Player A: 0 | Player B: 0
+
+Player B's turn
+Enter row1 col1 row2 col2: 
+       0   1   2   3   4   5
+0   .--- .--- .--- .--- .--- .
+                              
+1   .--- .--- .--- .--- .--- .
+                              
+2   .--- .--- .--- .--- .    .
+                              
+3   .    .    .    .    .    .
+                              
+4   .    .    .    .    .    .
+
+Player A: 0 | Player B: 0
+Waiting for Player A...
+
+       0   1   2   3   4   5
+0   .--- .--- .--- .--- .--- .
+                              
+1   .--- .--- .--- .--- .--- .
+                              
+2   .--- .--- .--- .--- .--- .
+                              
+3   .    .    .    .    .    .
+                              
+4   .    .    .    .    .    .
+
+Player A: 0 | Player B: 0
+
+Player B's turn
+Enter row1 col1 row2 col2: 
+       0   1   2   3   4   5
+0   .--- .--- .--- .--- .--- .
+                              
+1   .--- .--- .--- .--- .--- .
+                              
+2   .--- .--- .--- .--- .--- .
+                              
+3   .--- .    .    .    .    .
+                              
+4   .    .    .    .    .    .
+
+Player A: 0 | Player B: 0
+Waiting for Player A...
+
+       0   1   2   3   4   5
+0   .--- .--- .--- .--- .--- .
+                              
+1   .--- .--- .--- .--- .--- .
+                              
+2   .--- .--- .--- .--- .--- .
+                              
+3   .--- .--- .    .    .    .
+                              
+4   .    .    .    .    .    .
+
+Player A: 0 | Player B: 0
+
+Player B's turn
+Enter row1 col1 row2 col2: 
+       0   1   2   3   4   5
+0   .--- .--- .--- .--- .--- .
+                              
+1   .--- .--- .--- .--- .--- .
+                              
+2   .--- .--- .--- .--- .--- .
+                              
+3   .--- .--- .--- .    .    .
+                              
+4   .    .    .    .    .    .
+
+Player A: 0 | Player B: 0
+Waiting for Player A...
+
+       0   1   2   3   4   5
+0   .--- .--- .--- .--- .--- .
+                              
+1   .--- .--- .--- .--- .--- .
+                              
+2   .--- .--- .--- .--- .--- .
+                              
+3   .--- .--- .--- .--- .    .
+                              
+4   .    .    .    .    .    .
+
+Player A: 0 | Player B: 0
+
+Player B's turn
+Enter row1 col1 row2 col2: 
+       0   1   2   3   4   5
+0   .--- .--- .--- .--- .--- .
+                              
+1   .--- .--- .--- .--- .--- .
+                              
+2   .--- .--- .--- .--- .--- .
+                              
+3   .--- .--- .--- .--- .--- .
+                              
+4   .    .    .    .    .    .
+
+Player A: 0 | Player B: 0
+Waiting for Player A...
+
+       0   1   2   3   4   5
+0   .--- .--- .--- .--- .--- .
+                              
+1   .--- .--- .--- .--- .--- .
+                              
+2   .--- .--- .--- .--- .--- .
+                              
+3   .--- .--- .--- .--- .--- .
+                              
+4   .--- .    .    .    .    .
+
+Player A: 0 | Player B: 0
+
+Player B's turn
+Enter row1 col1 row2 col2: 
+       0   1   2   3   4   5
+0   .--- .--- .--- .--- .--- .
+                              
+1   .--- .--- .--- .--- .--- .
+                              
+2   .--- .--- .--- .--- .--- .
+                              
+3   .--- .--- .--- .--- .--- .
+                              
+4   .--- .--- .    .    .    .
+
+Player A: 0 | Player B: 0
+Waiting for Player A...
+
+       0   1   2   3   4   5
+0   .--- .--- .--- .--- .--- .
+                              
+1   .--- .--- .--- .--- .--- .
+                              
+2   .--- .--- .--- .--- .--- .
+                              
+3   .--- .--- .--- .--- .--- .
+                              
+4   .--- .--- .--- .    .    .
+
+Player A: 0 | Player B: 0
+
+Player B's turn
+Enter row1 col1 row2 col2: 
+       0   1   2   3   4   5
+0   .--- .--- .--- .--- .--- .
+                              
+1   .--- .--- .--- .--- .--- .
+                              
+2   .--- .--- .--- .--- .--- .
+                              
+3   .--- .--- .--- .--- .--- .
+                              
+4   .--- .--- .--- .--- .    .
+
+Player A: 0 | Player B: 0
+Waiting for Player A...
+
+       0   1   2   3   4   5
+0   .--- .--- .--- .--- .--- .
+                              
+1   .--- .--- .--- .--- .--- .
+                              
+2   .--- .--- .--- .--- .--- .
+                              
+3   .--- .--- .--- .--- .--- .
+                              
+4   .--- .--- .--- .--- .--- .
+
+Player A: 0 | Player B: 0
+
+Player B's turn
+Enter row1 col1 row2 col2: 
+       0   1   2   3   4   5
+0   .--- .--- .--- .--- .--- .
+    |                         
+1   .--- .--- .--- .--- .--- .
+                              
+2   .--- .--- .--- .--- .--- .
+                              
+3   .--- .--- .--- .--- .--- .
+                              
+4   .--- .--- .--- .--- .--- .
+
+Player A: 0 | Player B: 0
+Waiting for Player A...
+
+       0   1   2   3   4   5
+0   .--- .--- .--- .--- .--- .
+    | A  |                    
+1   .--- .--- .--- .--- .--- .
+                              
+2   .--- .--- .--- .--- .--- .
+                              
+3   .--- .--- .--- .--- .--- .
+                              
+4   .--- .--- .--- .--- .--- .
+
+Player A: 1 | Player B: 0
+Player A completed 1 box(es) and gets another turn!
+Waiting for Player A...
+
+       0   1   2   3   4   5
+0   .--- .--- .--- .--- .--- .
+    | A  | A  |               
+1   .--- .--- .--- .--- .--- .
+                              
+2   .--- .--- .--- .--- .--- .
+                              
+3   .--- .--- .--- .--- .--- .
+                              
+4   .--- .--- .--- .--- .--- .
+
+Player A: 2 | Player B: 0
+Player A completed 1 box(es) and gets another turn!
+Waiting for Player A...
+
+       0   1   2   3   4   5
+0   .--- .--- .--- .--- .--- .
+    | A  | A  | A  |          
+1   .--- .--- .--- .--- .--- .
+                              
+2   .--- .--- .--- .--- .--- .
+                              
+3   .--- .--- .--- .--- .--- .
+                              
+4   .--- .--- .--- .--- .--- .
+
+Player A: 3 | Player B: 0
+Player A completed 1 box(es) and gets another turn!
+Waiting for Player A...
+
+       0   1   2   3   4   5
+0   .--- .--- .--- .--- .--- .
+    | A  | A  | A  | A  |     
+1   .--- .--- .--- .--- .--- .
+                              
+2   .--- .--- .--- .--- .--- .
+                              
+3   .--- .--- .--- .--- .--- .
+                              
+4   .--- .--- .--- .--- .--- .
+
+Player A: 4 | Player B: 0
+Player A completed 1 box(es) and gets another turn!
+Waiting for Player A...
+
+       0   1   2   3   4   5
+0   .--- .--- .--- .--- .--- .
+    | A  | A  | A  | A  | A  |
+1   .--- .--- .--- .--- .--- .
+                              
+2   .--- .--- .--- .--- .--- .
+                              
+3   .--- .--- .--- .--- .--- .
+                              
+4   .--- .--- .--- .--- .--- .
+
+Player A: 5 | Player B: 0
+Player A completed 1 box(es) and gets another turn!
+Waiting for Player A...
+
+       0   1   2   3   4   5
+0   .--- .--- .--- .--- .--- .
+    | A  | A  | A  | A  | A  |
+1   .--- .--- .--- .--- .--- .
+    |                         
+2   .--- .--- .--- .--- .--- .
+                              
+3   .--- .--- .--- .--- .--- .
+                              
+4   .--- .--- .--- .--- .--- .
+
+Player A: 5 | Player B: 0
+
+Player B's turn
+Enter row1 col1 row2 col2: 
+       0   1   2   3   4   5
+0   .--- .--- .--- .--- .--- .
+    | A  | A  | A  | A  | A  |
+1   .--- .--- .--- .--- .--- .
+    | B  |                    
+2   .--- .--- .--- .--- .--- .
+                              
+3   .--- .--- .--- .--- .--- .
+                              
+4   .--- .--- .--- .--- .--- .
+
+Player A: 5 | Player B: 1
+Player B completed 1 box(es) and gets another turn!
+
+Player B's turn
+Enter row1 col1 row2 col2: 
+       0   1   2   3   4   5
+0   .--- .--- .--- .--- .--- .
+    | A  | A  | A  | A  | A  |
+1   .--- .--- .--- .--- .--- .
+    | B  | B  |               
+2   .--- .--- .--- .--- .--- .
+                              
+3   .--- .--- .--- .--- .--- .
+                              
+4   .--- .--- .--- .--- .--- .
+
+Player A: 5 | Player B: 2
+Player B completed 1 box(es) and gets another turn!
+
+Player B's turn
+Enter row1 col1 row2 col2: 
+       0   1   2   3   4   5
+0   .--- .--- .--- .--- .--- .
+    | A  | A  | A  | A  | A  |
+1   .--- .--- .--- .--- .--- .
+    | B  | B  | B  |          
+2   .--- .--- .--- .--- .--- .
+                              
+3   .--- .--- .--- .--- .--- .
+                              
+4   .--- .--- .--- .--- .--- .
+
+Player A: 5 | Player B: 3
+Player B completed 1 box(es) and gets another turn!
+
+Player B's turn
+Enter row1 col1 row2 col2: 
+       0   1   2   3   4   5
+0   .--- .--- .--- .--- .--- .
+    | A  | A  | A  | A  | A  |
+1   .--- .--- .--- .--- .--- .
+    | B  | B  | B  | B  |     
+2   .--- .--- .--- .--- .--- .
+                              
+3   .--- .--- .--- .--- .--- .
+                              
+4   .--- .--- .--- .--- .--- .
+
+Player A: 5 | Player B: 4
+Player B completed 1 box(es) and gets another turn!
+
+Player B's turn
+Enter row1 col1 row2 col2: 
+       0   1   2   3   4   5
+0   .--- .--- .--- .--- .--- .
+    | A  | A  | A  | A  | A  |
+1   .--- .--- .--- .--- .--- .
+    | B  | B  | B  | B  | B  |
+2   .--- .--- .--- .--- .--- .
+                              
+3   .--- .--- .--- .--- .--- .
+                              
+4   .--- .--- .--- .--- .--- .
+
+Player A: 5 | Player B: 5
+Player B completed 1 box(es) and gets another turn!
+
+Player B's turn
+Enter row1 col1 row2 col2: 
+       0   1   2   3   4   5
+0   .--- .--- .--- .--- .--- .
+    | A  | A  | A  | A  | A  |
+1   .--- .--- .--- .--- .--- .
+    | B  | B  | B  | B  | B  |
+2   .--- .--- .--- .--- .--- .
+    |                         
+3   .--- .--- .--- .--- .--- .
+                              
+4   .--- .--- .--- .--- .--- .
+
+Player A: 5 | Player B: 5
+Waiting for Player A...
+
+       0   1   2   3   4   5
+0   .--- .--- .--- .--- .--- .
+    | A  | A  | A  | A  | A  |
+1   .--- .--- .--- .--- .--- .
+    | B  | B  | B  | B  | B  |
+2   .--- .--- .--- .--- .--- .
+    | A  |                    
+3   .--- .--- .--- .--- .--- .
+                              
+4   .--- .--- .--- .--- .--- .
+
+Player A: 6 | Player B: 5
+Player A completed 1 box(es) and gets another turn!
+Waiting for Player A...
+
+       0   1   2   3   4   5
+0   .--- .--- .--- .--- .--- .
+    | A  | A  | A  | A  | A  |
+1   .--- .--- .--- .--- .--- .
+    | B  | B  | B  | B  | B  |
+2   .--- .--- .--- .--- .--- .
+    | A  | A  |               
+3   .--- .--- .--- .--- .--- .
+                              
+4   .--- .--- .--- .--- .--- .
+
+Player A: 7 | Player B: 5
+Player A completed 1 box(es) and gets another turn!
+Waiting for Player A...
+
+       0   1   2   3   4   5
+0   .--- .--- .--- .--- .--- .
+    | A  | A  | A  | A  | A  |
+1   .--- .--- .--- .--- .--- .
+    | B  | B  | B  | B  | B  |
+2   .--- .--- .--- .--- .--- .
+    | A  | A  | A  |          
+3   .--- .--- .--- .--- .--- .
+                              
+4   .--- .--- .--- .--- .--- .
+
+Player A: 8 | Player B: 5
+Player A completed 1 box(es) and gets another turn!
+Waiting for Player A...
+
+       0   1   2   3   4   5
+0   .--- .--- .--- .--- .--- .
+    | A  | A  | A  | A  | A  |
+1   .--- .--- .--- .--- .--- .
+    | B  | B  | B  | B  | B  |
+2   .--- .--- .--- .--- .--- .
+    | A  | A  | A  | A  |     
+3   .--- .--- .--- .--- .--- .
+                              
+4   .--- .--- .--- .--- .--- .
+
+Player A: 9 | Player B: 5
+Player A completed 1 box(es) and gets another turn!
+Waiting for Player A...
+
+       0   1   2   3   4   5
+0   .--- .--- .--- .--- .--- .
+    | A  | A  | A  | A  | A  |
+1   .--- .--- .--- .--- .--- .
+    | B  | B  | B  | B  | B  |
+2   .--- .--- .--- .--- .--- .
+    | A  | A  | A  | A  | A  |
+3   .--- .--- .--- .--- .--- .
+                              
+4   .--- .--- .--- .--- .--- .
+
+Player A: 10 | Player B: 5
+Player A completed 1 box(es) and gets another turn!
+Waiting for Player A...
+
+       0   1   2   3   4   5
+0   .--- .--- .--- .--- .--- .
+    | A  | A  | A  | A  | A  |
+1   .--- .--- .--- .--- .--- .
+    | B  | B  | B  | B  | B  |
+2   .--- .--- .--- .--- .--- .
+    | A  | A  | A  | A  | A  |
+3   .--- .--- .--- .--- .--- .
+    |                         
+4   .--- .--- .--- .--- .--- .
+
+Player A: 10 | Player B: 5
+
+Player B's turn
+Enter row1 col1 row2 col2: 
+       0   1   2   3   4   5
+0   .--- .--- .--- .--- .--- .
+    | A  | A  | A  | A  | A  |
+1   .--- .--- .--- .--- .--- .
+    | B  | B  | B  | B  | B  |
+2   .--- .--- .--- .--- .--- .
+    | A  | A  | A  | A  | A  |
+3   .--- .--- .--- .--- .--- .
+    | B  |                    
+4   .--- .--- .--- .--- .--- .
+
+Player A: 10 | Player B: 6
+Player B completed 1 box(es) and gets another turn!
+
+Player B's turn
+Enter row1 col1 row2 col2: 
+       0   1   2   3   4   5
+0   .--- .--- .--- .--- .--- .
+    | A  | A  | A  | A  | A  |
+1   .--- .--- .--- .--- .--- .
+    | B  | B  | B  | B  | B  |
+2   .--- .--- .--- .--- .--- .
+    | A  | A  | A  | A  | A  |
+3   .--- .--- .--- .--- .--- .
+    | B  | B  |               
+4   .--- .--- .--- .--- .--- .
+
+Player A: 10 | Player B: 7
+Player B completed 1 box(es) and gets another turn!
+
+Player B's turn
+Enter row1 col1 row2 col2: 
+       0   1   2   3   4   5
+0   .--- .--- .--- .--- .--- .
+    | A  | A  | A  | A  | A  |
+1   .--- .--- .--- .--- .--- .
+    | B  | B  | B  | B  | B  |
+2   .--- .--- .--- .--- .--- .
+    | A  | A  | A  | A  | A  |
+3   .--- .--- .--- .--- .--- .
+    | B  | B  | B  |          
+4   .--- .--- .--- .--- .--- .
+
+Player A: 10 | Player B: 8
+Player B completed 1 box(es) and gets another turn!
+
+Player B's turn
+Enter row1 col1 row2 col2: 
+       0   1   2   3   4   5
+0   .--- .--- .--- .--- .--- .
+    | A  | A  | A  | A  | A  |
+1   .--- .--- .--- .--- .--- .
+    | B  | B  | B  | B  | B  |
+2   .--- .--- .--- .--- .--- .
+    | A  | A  | A  | A  | A  |
+3   .--- .--- .--- .--- .--- .
+    | B  | B  | B  | B  |     
+4   .--- .--- .--- .--- .--- .
+
+Player A: 10 | Player B: 9
+Player B completed 1 box(es) and gets another turn!
+
+Player B's turn
+Enter row1 col1 row2 col2: 
+       0   1   2   3   4   5
+0   .--- .--- .--- .--- .--- .
+    | A  | A  | A  | A  | A  |
+1   .--- .--- .--- .--- .--- .
+    | B  | B  | B  | B  | B  |
+2   .--- .--- .--- .--- .--- .
+    | A  | A  | A  | A  | A  |
+3   .--- .--- .--- .--- .--- .
+    | B  | B  | B  | B  | B  |
+4   .--- .--- .--- .--- .--- .
+
+Player A: 10 | Player B: 10
+Player B completed 1 box(es) and gets another turn!
+
+       0   1   2   3   4   5
+0   .--- .--- .--- .--- .--- .
+    | A  | A  | A  | A  | A  |
+1   .--- .--- .--- .--- .--- .
+    | B  | B  | B  | B  | B  |
+2   .--- .--- .--- .--- .--- .
+    | A  | A  | A  | A  | A  |
+3   .--- .--- .--- .--- .--- .
+    | B  | B  | B  | B  | B  |
+4   .--- .--- .--- .--- .--- .
+
+FINAL SCORE
+Player A: 10
+Player B: 10
+It's a tie!
